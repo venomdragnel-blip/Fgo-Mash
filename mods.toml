@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="aegis"
+version="1.0.0"
+displayName="Aegis Shield"
+description="Щит з магічним бар'єром та ультою-замком"
