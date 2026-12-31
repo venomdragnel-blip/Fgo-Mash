@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: for f in *.zip; do unzip -o "$f" -d project; done
+      - run: unzip -o aegis-v3.zip -d project
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
